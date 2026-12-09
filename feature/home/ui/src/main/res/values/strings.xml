@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_title">Home</string>
+    <string name="home_welcome">Welcome, %1$s</string>
+    <string name="home_signed_in_as">%1$s · %2$s</string>
+    <string name="home_accounts_header">Your accounts</string>
+    <string name="account_type_current">Current account</string>
+    <string name="account_type_savings">Savings account</string>
+    <string name="account_type_card">Credit card</string>
+    <string name="account_content_description">%1$s, account number ending %2$s, available balance %3$s</string>
+    <string name="account_details_title">Account details</string>
+    <string name="account_details_type">Account type</string>
+    <string name="account_details_number">Account number</string>
+    <string name="account_details_balance">Available balance</string>
+</resources>
